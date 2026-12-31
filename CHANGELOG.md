@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-31)
+
+- The Necromancer skin on the Steam Workshop has a new name (it was The Rimebound). The mod now knows both names, so the lantern keeps its blue light.
+- No gameplay changes.
+
 ## 1.0.0 (2026-12-31)
 
 First public release.

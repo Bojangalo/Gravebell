@@ -5,7 +5,7 @@ the work for you. **Three new weapons and a new class, single-player only.**
 
 ### [Download the latest version](../../releases/latest)
 
-Get `Gravebell-1.0.0.zip` there, then follow the [install steps](#install).
+Get `Gravebell-1.0.1.zip` there, then follow the [install steps](#install).
 
 ![An army of 120 undead flanking the Necromancer](images/army.jpg)
 
@@ -89,7 +89,7 @@ Starts with the Gravebell. 15% less health, a little more luck and speed.
 - Goblin Catapult goblins rise as Grave Hounds when their time runs out.
 
 The skin in the screenshots is **[Necromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3867121338)**, a separate download on the Steam Workshop.
-Subscribe to it there, then choose it in the character picker, where it is listed as The Rimebound.
+Subscribe to it there, then choose it in the character picker.
 
 ### Small extras
 
@@ -112,7 +112,7 @@ Subscribe to it there, then choose it in the character picker, where it is liste
 1. Install **BepInEx 6 for IL2CPP, Windows x64** into the game folder (the one with `Go Next.exe`). The mod was tested
    with bleeding-edge build 793: https://builds.bepinex.dev/projects/bepinex_be (*BepInEx-Unity.IL2CPP-win-x64*).
 2. Start the game once, wait for the menu, then quit. The first start takes a few minutes.
-3. Download `Gravebell-1.0.0.zip` from [Releases](../../releases/latest), not the green *Code* button, and unzip it.
+3. Download `Gravebell-1.0.1.zip` from [Releases](../../releases/latest), not the green *Code* button, and unzip it.
    Copy its `BepInEx` folder into the game folder and let it merge.
 4. Start the game from Steam. Pick **Necromancer** in Plaguey's place, or take one of the weapons when it is offered.
 
