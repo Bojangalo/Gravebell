@@ -165,6 +165,6 @@ Delete `BepInEx/plugins/Gravebell` and `BepInEx/patchers/GravebellInteropFix`. Y
 ## Credits
 
 - Runs on [BepInEx](https://github.com/BepInEx/BepInEx), with Il2CppInterop, HarmonyX and Mono.Cecil. None of them are included in the zip.
-- Made with AI: Claude, by Anthropic, wrote the code and the scripts that build the models and icons, from the author's
+- Made with AI: Claude, by Anthropic, is a contributor and wrote the code and the scripts that build the models and icons, from the author's
   designs and play-testing. Minions use the game's own monster models, read from your installed copy.
 - An unofficial fan mod. Go Next! belongs to its developers, and no game files are included.
