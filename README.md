@@ -88,8 +88,8 @@ Starts with the Gravebell. 15% less health, a little more luck and speed.
 - **Grave Pact:** at full souls, a hit that would kill you takes your souls and 10 minions instead. Once every 90 seconds.
 - Goblin Catapult goblins rise as Grave Hounds when their time runs out.
 
-The skin in the screenshots is **The Rimebound**. It is a separate download on the Steam Workshop.
-Subscribe to it there, then choose it in the character picker.
+The skin in the screenshots is **[Necromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3867121338)**, a separate download on the Steam Workshop.
+Subscribe to it there, then choose it in the character picker, where it is listed as The Rimebound.
 
 ### Small extras
 
