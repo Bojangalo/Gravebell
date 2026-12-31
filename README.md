@@ -54,23 +54,39 @@ when they die. Weak monsters are executed. Dashing leaves a trail of frost.
 | 20 | **Reaping Throw** (the scythe flies out and back) and **Frost Crescent** (every sweep launches a blade of ice) |
 | 30 | **Glacial Spikes**, **Frozen Lake** (the ground freezes, cracks and explodes) and **Ice Tombs** (executed monsters become bursting pillars) |
 | 40 | **Remorseless Winter**: a blizzard rages around you |
-| 50 | Four ultimates that take turns, one every 14 seconds: **Winter's Harvest** (three giant scythes), **Frost Wyrm** (a dragon that breathes frost and crashes into the crowd), **Reaper's Toll** (one enormous cut) and **Avatar of Winter** (wings, a crown and a huge scythe) |
+| 50 | **Four ultimates** that take turns, explained below |
+
+#### The four ultimates
+
+They come in this order, at least 14 seconds apart. Each one waits until a crowd or a boss is close enough.
+
+| Ultimate | What it does |
+|---|---|
+| **Winter's Harvest** | Three giant scythes whirl around you for 5 seconds. They add Frost and execute monsters under 20% health. |
+| **Frost Wyrm** | An ice dragon flies over the crowd. Its breath freezes everything it touches, then it crashes into the crowd for even more damage. |
+| **Reaper's Toll** | Everything around you freezes for a moment, then one enormous cut hits it all for three times the damage of a normal sweep. It executes monsters under 20% health. |
+| **Avatar of Winter** | You become a spirit of winter for 8 seconds. Every main sweep freezes what it hits right away, your scythe reaches up to 80% further and your ice blades from Frost Crescent are 50% bigger. |
+
+Frozen monsters take 50% more damage and shatter when they die, so the ultimates also set up your other powers.
 
 ### Pestilence
 
 ![Pestilence](images/pestilence.jpg)
 
-Hurls rotting skulls that burst into clouds of plague and locusts. Poison keeps stacking, and the more monsters are
-infected, the stronger the clouds become.
+Hurls rotting skulls that burst into clouds of plague and let out locusts, which hunt from monster to monster. Both
+poison everything they touch, and the poison keeps stacking.
+
+**Outbreak:** the more monsters are infected at the same time, the bigger and stronger your clouds become. Pestilence
+starts slowly and is at its best in a huge crowd.
 
 | Level | Power |
 |---|---|
-| 10 | Infected monsters leave a cloud where they die |
-| 20 | **Blight Veins** crawl from the clouds to infect more monsters. Bosses and elites take more poison. |
-| 25 | One more skull per throw |
-| 30 | **Grasping Dead**: rotten hands hold monsters in the gas and drag them under. Skulls split in two. |
-| 40 | The infected spread the plague to others |
-| 50 | **Pandemic**: every 12 seconds a giant skull screams, and a wave of locusts and rot bursts the boils on everything around you |
+| 10 | Infected monsters leave a small plague cloud where they die. |
+| 20 | **Blight Veins** crawl out of your clouds and infect monsters standing outside them. Bosses and elites take 50% more poison, and it lasts longer. |
+| 25 | You throw one more skull at a time. |
+| 30 | **Grasping Dead**: rotten hands grab heavily poisoned monsters in your clouds and hold them still for 1.5 seconds, while their poison hurts 50% more. Bosses are slowed instead. Each skull also splits, sending two more at other monsters. |
+| 40 | Heavily poisoned monsters spread the plague to others next to them, every second. |
+| 50 | **Pandemic**: every 12 seconds a giant skull screams and a wave of locusts and rot rolls outward. Infected monsters take 3 seconds' worth of their poison in one burst and stay poisoned. Healthy ones are hurt and infected. |
 
 ### The Death Set
 
