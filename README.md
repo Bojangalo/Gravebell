@@ -5,7 +5,7 @@ the work for you. **Three new weapons and a new class, single-player only.**
 
 ### [Download the latest version](../../releases/latest)
 
-Get `Gravebell-1.0.1.zip` there, then follow the [install steps](#install).
+Get `Gravebell-1.0.1.zip` there, then follow the [install steps](#install). See also [how to obtain](#how-to-obtain) each weapon.
 
 ![An army of 120 undead flanking the Necromancer](images/army.jpg)
 
@@ -96,6 +96,25 @@ Subscribe to it there, then choose it in the character picker.
 - The Chest Runner (the fleeing mimic chest) glows gold through walls.
 - The damage number on the boss bar stays visible instead of flickering.
 - The mod's effects follow the game's own effects preset: Cinematic, Balanced, Competitive or Minimal.
+
+## How to obtain
+
+The mod's weapons and class take the place of ones already in the game, so you unlock them the way the game normally
+does. If you already own the original, you have the new one as soon as the mod is installed.
+
+| To get | Unlock this in the game | How |
+|---|---|---|
+| **The Necromancer** | Plaguey | Survive 5 minutes into an eclipse. The eclipse comes with the superboss, at 10:00. |
+| **Gravebell** | Plague | Buy it in the UPGRADE TREE, on the Nuclear Test Site branch. The Necromancer always starts with it. |
+| **Rimereaper** | Blood Crescent | Buy it in the UPGRADE TREE, on the Nuclear Test Site branch. |
+| **Pestilence** | Coronabirus | Buy it in the UPGRADE TREE, on the Pyramid Necropolis branch. |
+| **Necromancer skin** | Plaguey | Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867121338), then choose it in the character picker. |
+
+- **Upgrade tree:** a branch opens once you have reached its map. You pay with that map's materials or with Dark Matter,
+  and you need to own the node before it.
+- **In a run:** once unlocked, the weapons can show up in your level-up choices. Check that they are switched on in
+  UNLOCKS > WEAPONS.
+- **The Death Set:** have the Gravebell and the Rimereaper in the same run.
 
 ## Good to know before you install
 
