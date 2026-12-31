@@ -86,7 +86,7 @@ Starts with the Gravebell. 15% less health, a little more luck and speed.
 - **Soul Harvest:** minion kills store souls, up to 50. Each soul gives your minions 2% more damage.
 - **Lichform (Q):** spend your souls to become a lich for 5 to 10 seconds. You take 80% less damage, your army speeds up and every volley fires twice.
 - **Grave Pact:** at full souls, a hit that would kill you takes your souls and 10 minions instead. Once every 90 seconds.
-- Goblin Catapult goblins rise as Grave Hounds when their time runs out.
+
 
 The skin in the screenshots is **[Necromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3867121338)**, a separate download on the Steam Workshop.
 Subscribe to it there, then choose it in the character picker.
