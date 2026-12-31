@@ -94,7 +94,6 @@ Subscribe to it there, then choose it in the character picker.
 ### Small extras
 
 - The Chest Runner (the fleeing mimic chest) glows gold through walls.
-- The damage number on the boss bar stays visible instead of flickering.
 - The mod's effects follow the game's own effects preset: Cinematic, Balanced, Competitive or Minimal.
 
 ## How to obtain
