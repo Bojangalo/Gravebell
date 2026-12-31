@@ -31,11 +31,11 @@ kills gets back up and fights for you. Dashing swings the bell; five swings ring
 
 | Level | Power |
 |---|---|
-| 1 | **Grave Hounds** rise from your kills. The army grows with every level: 4 minions at first, 15 at level 10, 30 at 20, 50 at 30, 80 at 40 and 120 at 50. |
-| 10 | **Revenants**: slain monsters can rise as themselves, on your side. Hounds pounce after a dash. 3 spears. |
-| 20 | **Bone Colossus**: every 10th kill raises a giant burning skeleton that slams the ground. Spears pierce more. |
-| 30 | Minions burst when their time is up and leave slowing ground. Spears stick, then burst. |
-| 40 | **Necrotic Plague**: infected monsters explode when they die and infect others. 5 spears. |
+| 1 | **Grave Hounds** rise from your kills. The army grows with every level: 4 minions at first, 15 at level 10, 30 at 20, 50 at 30, 80 at 40 and 120 at 50. You fire 2 soul spears at a time. |
+| 10 | **Revenants**: slain monsters can rise as themselves, on your side. Hounds pounce after a dash. You now fire 3 spears at a time. |
+| 20 | **Bone Colossus**: every 10th kill raises a giant burning skeleton that slams the ground. Spears go through 4 monsters instead of 2. |
+| 30 | Minions burst when their time is up and leave slowing ground. Spears stick in monsters, then burst. |
+| 40 | **Necrotic Plague**: infected monsters explode when they die and infect others. You now fire 5 spears at a time. |
 | 50 | **Death** himself comes every 30 seconds, sweeps the crowd and hunts for up to 20 seconds, bosses first. The bigger your army, the harder he hits. He marks a boss or elite, and the mark ends in one huge blow. |
 
 ### Rimereaper
