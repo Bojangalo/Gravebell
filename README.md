@@ -71,8 +71,8 @@ Frozen monsters take 50% more damage and shatter when they die, so the ultimates
 
 #### Coming in the next update: a scythe that evolves
 
-The Rimereaper gets a new model that changes form as you level it. At level 30 the skull screams and its crown burns with
-soulfire. At level 50 the blade shatters and blue souls fly around it.
+The Rimereaper gets a new model that changes form as you level it. At level 30 the crown gives way to frost-tipped horns, and
+the skull screams and burns with soulfire. At level 50 the crown returns, the blade shatters and blue souls fly around it.
 
 ![Preview of the new Rimereaper at levels 1, 30 and 50](images/scythe-forms.jpg)
 
