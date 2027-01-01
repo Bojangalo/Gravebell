@@ -69,6 +69,17 @@ They come in this order, at least 14 seconds apart. Each one waits until a crowd
 
 Frozen monsters take 50% more damage and shatter when they die, so the ultimates also set up your other powers.
 
+#### Coming in the next update: a scythe that evolves
+
+The Rimereaper gets a new model that changes form as you level it. At level 30 the skull screams and its crown burns with
+soulfire. At level 50 the blade shatters and blue souls fly around it.
+
+![Preview of the new Rimereaper at levels 1, 30 and 50](images/scythe-forms.jpg)
+
+![Preview of the level 50 form in motion](images/scythe-level50.gif)
+
+*Previews of the 3D model, not in-game screenshots.*
+
 ### Pestilence
 
 ![Pestilence](images/pestilence.jpg)
