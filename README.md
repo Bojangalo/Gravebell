@@ -97,6 +97,8 @@ everything around you, strikes it with the force of eight sweeps and executes wh
 
 ### The Necromancer
 
+![The Necromancer with a full Soul Harvest and Grave Pact ready](images/necromancer.jpg)
+
 Starts with the Gravebell. 15% less health, a little more luck and speed.
 
 - **Soul Harvest:** minion kills store souls, up to 50. Each soul gives your minions 2% more damage.
