@@ -5,7 +5,7 @@ the work for you. **Three new weapons and a new class, single-player only.**
 
 ### [Download the latest version](../../releases/latest)
 
-Get `Gravebell-1.0.2.zip` there, then follow the [install steps](#install). See also [how to obtain](#how-to-obtain) each weapon.
+Get `Gravebell-1.0.3.zip` there, then follow the [install steps](#install). See also [how to obtain](#how-to-obtain) each weapon.
 
 ![An army of 120 undead flanking the Necromancer](images/army.jpg)
 
@@ -69,16 +69,16 @@ They come in this order, at least 14 seconds apart. Each one waits until a crowd
 
 Frozen monsters take 50% more damage and shatter when they die, so the ultimates also set up your other powers.
 
-#### Coming in the next update: a scythe that evolves
+#### A scythe that evolves
 
-The Rimereaper gets a new model that changes form as you level it. At level 30 the blade gets bigger, the crown gives way to frost-tipped horns, and
+The Rimereaper changes form as you level it. At level 30 the blade gets bigger, the crown gives way to frost-tipped horns, and
 the skull screams and burns with soulfire. At level 50 the crown returns, the blade shatters and blue souls fly around it.
 
-![Preview of the new Rimereaper at levels 1, 30 and 50](images/scythe-forms.jpg)
+![The Rimereaper at levels 1, 30 and 50](images/scythe-forms.jpg)
 
-![Preview of the level 50 form in motion](images/scythe-level50.gif)
+![The level 50 form in motion](images/scythe-level50.gif)
 
-*Previews of the 3D model, not in-game screenshots.*
+*Renders of the 3D model, not in-game screenshots.*
 
 ### Pestilence
 
@@ -161,12 +161,12 @@ does. If you already own the original, you have the new one as soon as the mod i
    Other downloads on the BepInEx site have almost the same name. The **Mono** ones don't work with this game.
 2. Unzip it into the game folder, the one with `Go Next.exe` (in Steam: right-click the game, **Manage > Browse local files**).
    You should now see a `dotnet` folder and `winhttp.dll` next to `Go Next.exe`. No `dotnet` folder means it is the wrong download.
-3. Download `Gravebell-1.0.2.zip` from [Releases](../../releases/latest), not the green *Code* button, and unzip it.
+3. Download `Gravebell-1.0.3.zip` from [Releases](../../releases/latest), not the green *Code* button, and unzip it.
    Copy its `BepInEx` folder into the game folder and let it merge.
 4. Start the game from Steam. The first start can take a few minutes, so give it time.
 5. Pick **Necromancer** in Plaguey's place, or take one of the weapons when it is offered.
 
-**Updating from 1.0.0 or 1.0.1:** close the game, copy the new `BepInEx` folder over the old one and replace the files.
+**Updating from an older version:** close the game, copy the new `BepInEx` folder over the old one and replace the files.
 
 The zip holds two files: `plugins/Gravebell/Gravebell.dll` is the mod, and
 `patchers/GravebellInteropFix/GravebellInteropFix.dll` repairs files that BepInEx generates incorrectly for this game,
