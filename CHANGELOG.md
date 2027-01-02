@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4 (2027-01-01)
+
+- Balance: the Bone Colossus can no longer stay up almost all the time. Kills while it's up don't count anymore, and after it falls it rests for 20 seconds before the next 10 kills raise a new one. You can change the rest time with `ColossusRest` in the settings file.
+- Fixed: critical hits also multiplied the part of a Rimereaper ice shatter that comes from the monster's max health. Late in a run that made shatters far stronger than intended. Shatters can still crit, but only on their normal damage.
+
 ## 1.0.3 (2027-01-01)
 
 - The Rimereaper has a completely new model: a frozen rune blade with a cold blue aura, a crowned skull and a handle wrapped in chains and skulls.
