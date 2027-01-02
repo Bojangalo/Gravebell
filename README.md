@@ -33,7 +33,7 @@ fight for you. The bell tolls every 4 seconds and hurts everything around you. D
 |---|---|
 | 1 | **The Turned**: a monster killed by one of your spears has a 50% chance to rise and fight for you. The army grows as you level: up to 4 minions until level 5, 10 at level 10, 25 at 20, 50 at 30, 80 at 40 and 120 at 50. You fire 2 soul spears at a time. |
 | 10 | You can now fire 3 spears at a time. |
-| 20 | **Grave Hounds**: now kills by the bell, poison and your minions can raise the dead too. Most rise as skeletons that pounce after a dash. **Bone Colossus**: every 10th kill raises a giant burning skeleton that slams the ground. Spears go through 4 monsters instead of 2. |
+| 20 | **Grave Hounds**: now kills by the bell, poison and your minions can raise the dead too. Most rise as skeletons that pounce after a dash. **Bone Colossus**: every 10th kill raises a giant burning skeleton that draws monsters to itself and slams the ground, slowing everything it hits. Spears go through 4 monsters instead of 2. |
 | 30 | Minions burst when their time is up and leave slowing ground. Spears stick in monsters, then burst. |
 | 40 | **Necrotic Plague**: infected monsters explode when they die and infect others. You can now fire 5 spears at a time. |
 | 50 | **Death** himself comes every 30 seconds, sweeps the crowd and hunts for up to 20 seconds, bosses first. The bigger your army, the harder he hits. He marks a boss or elite, and the mark ends in one huge blow. |
