@@ -151,9 +151,6 @@ does. If you already own the original, you have the new one as soon as the mod i
 ## Good to know before you install
 
 - **Achievements still work.** You can earn Steam achievements with the mod installed.
-- **No Ranked or leaderboards for modded runs.** If a run has the Gravebell, Rimereaper or Pestilence in it, or you play
-  the Necromancer, your Ranked rating doesn't change and nothing is sent to the online leaderboards. All other runs
-  count as usual.
 - **Single-player only.** In co-op the weapons go back to the game's originals.
 - **Very strong at level 50.** It is meant as a power fantasy, not as a balanced weapon pack.
 - **Lots of flashing effects** at high levels. Choose Minimal in the game's effects setting to calm them down.
