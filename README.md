@@ -80,6 +80,10 @@ the skull screams and burns with soulfire. At level 50 the crown returns, the bl
 
 *Renders of the 3D model, not in-game screenshots.*
 
+![The Rimereaper in the game at levels 1, 30 and 50](images/scythe-forms-in-game.jpg)
+
+*The three forms in the game.*
+
 ### Pestilence
 
 ![Pestilence](images/pestilence.jpg)
